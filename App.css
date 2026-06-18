@@ -1,0 +1,12 @@
+.card{
+  width: 500px;
+  margin: auto;
+  margin-top: 50px;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+h1{
+  text-align: center;
+}
